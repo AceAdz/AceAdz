@@ -13,6 +13,7 @@
 ## 🧠 About Me
 - IT student
 - law student
+- Game Design student
 - focused on building new projects 
 - constantly improving my knowledge 
 
@@ -33,6 +34,7 @@
 <a href="https://www.jetbrains.com/pycharm/" target="_blank"><img src="https://skillicons.dev/icons?i=pycharm&theme=dark" /></a>
 <a href="https://supabase.com/" target="_blank">
   <img src="https://skillicons.dev/icons?i=supabase&theme=dark" />
+  
 </a>
 
 ### learning rn  
